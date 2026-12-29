@@ -3,7 +3,7 @@
 A two-page Tableau dashboard built on SQL-aggregated retail data from five countries. It shows where sales come from, which brands and categories drive them, and how customers pay and ship.
 
 ![Sales page](images/Sales.png)
-![Customers and brands page](images/Customers_and_Brands.png)
+![Customers and brands page](images/Customer_and_Brands.png)
 
 ## Business Problem
 
